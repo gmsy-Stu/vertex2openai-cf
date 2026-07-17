@@ -1,5 +1,5 @@
 #:schema node_modules/wrangler/config-schema.json
-name = "vertex2openai"
+name = "vertex2openai-cf"
 main = "src/index.ts"
 compatibility_date = "2026-04-21"
 compatibility_flags = ["nodejs_compat"]
